@@ -1,0 +1,15 @@
+{
+  "name": "language-bridge-backend",
+  "version": "1.0.0",
+  "description": "Backend de paiement Orange Money (via Monetbil) pour Language Bridge",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5"
+  }
+}
